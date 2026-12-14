@@ -60,7 +60,7 @@ converter.py          — encoding converter (cp1251 → utf-8) for extra text s
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/ENC3LL/ANN-GPT
+git clone https://github.com/VYAREY/ANN-GPT
 cd ANN-GPT
 
 # 2. Install dependencies
@@ -147,7 +147,7 @@ converter.py          — конвертер кодировок (cp1251 → utf-
 
 ```bash
 # 1. Клонируй репозиторий
-git clone https://github.com/ENC3LL/ANN-GPT
+git clone https://github.com/VYAREY/ANN-GPT
 cd ANN-GPT
 
 # 2. Установи зависимости
